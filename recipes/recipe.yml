@@ -18,9 +18,13 @@ modules:
         destination: / # copies files/system/* (* means everything inside it) into your image's root folder /
 
   - type: dnf
+    repos:
+      files:
+        - https://repo.papi-ux.com/fedora/polaris.repo
     install:
       packages:
         - plasma-bigscreen
+        - polaris
         - https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.rpm
 
   - type: default-flatpaks
@@ -34,5 +38,7 @@ modules:
           - org.localsend.localsend_app
           - io.github.benjamimgois.goverlay
           - rocks.shy.VacuumTube
+          - tv.kodi.Kodi
+          - io.github.Faugus.faugus-launcher
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
