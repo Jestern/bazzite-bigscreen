@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+
+# Stop wireplumber before so kodi can get exclusive access
+systemctl --user stop wireplumber
+
+sudo systemctl stop plasmalogin.service && sudo systemctl start kodi-gbm.service && loginctl terminate-user $USER
