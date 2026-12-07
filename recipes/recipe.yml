@@ -22,7 +22,7 @@ modules:
       packages:
         - plasma-bigscreen
         - goverlay
-        - https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.rpm
+        # - https://github.com/edde746/plezy/releases/latest/download/plezy-linux-x64.rpm
 
   - type: default-flatpaks
     configurations:
@@ -32,5 +32,6 @@ modules:
         install: # system flatpaks we want all users to have and not remove
           - io.moonfin.moonfin
           - com.moonlight_stream.Moonlight
+          - org.localsend.localsend_app
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
