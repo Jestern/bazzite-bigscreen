@@ -19,6 +19,7 @@ modules:
 
   - type: dnf
     repos:
+      nonfree: rpmfusion
       files:
         - https://repo.papi-ux.com/fedora/polaris.repo
     install:
